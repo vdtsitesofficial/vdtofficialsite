@@ -956,6 +956,30 @@ export default function Home() {
               <a
                 className="vdt-portfolio__card"
                 role="listitem"
+                href="/work/the-second-horizon"
+                aria-label="The Second Horizon case study"
+                data-name="The Second Horizon"
+                data-tags="Author · Book Website"
+              >
+                <div className="vdt-portfolio__card-frame">
+                  <div className="vdt-portfolio__card-bezel">
+                    <span className="vdt-portfolio__card-cam"></span>
+                  </div>
+                  <div className="vdt-portfolio__card-screen">
+                    <img
+                      className="vdt-portfolio__card-shot"
+                      src="/lab/shots/secondhorizon.webp"
+                      alt="The Second Horizon book website by VDT Sites, for Nanaimo author Paul F. Van Ryssel"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </a>
+
+              <a
+                className="vdt-portfolio__card"
+                role="listitem"
                 href="/work/smugglers-cove"
                 aria-label="Smugglers' Cove Pub case study"
                 data-name="Smugglers' Cove Pub"

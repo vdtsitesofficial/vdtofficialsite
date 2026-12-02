@@ -447,6 +447,64 @@ export const CASE_STUDIES: CaseStudy[] = [
     ],
   },
   {
+    slug: "the-second-horizon",
+    // Paul's second site with us (the first was his council campaign). His
+    // Google review is about that campaign site, so no reviewAuthor here.
+    // Went public on thesecondhorizon.ca 2026-12-01.
+    name: "The Second Horizon",
+    kicker: "Book website · Nanaimo, BC",
+    headline: "A quiet website for a reflective book",
+    intro:
+      "The Second Horizon is Nanaimo author Paul F. Van Ryssel's book for men about identity, loss and change. Paul had drafted a website for it himself. We rebuilt it as one calm page in his own colours, where readers can read a full passage, ask for a signed copy or write to him, and every word and photo is his to change.",
+    liveUrl: "https://thesecondhorizon.ca",
+    year: "2026",
+    stackLine: "Custom build · Self-serve editing · Signed copy requests · Domain setup",
+    metaTitle: "Book Website Design for a Nanaimo Author",
+    metaDescription:
+      "How we rebuilt a Nanaimo author's book website: one calm page in his colours, signed copy requests with pickup or shipping, a letter form and self-serve editing.",
+    client:
+      "Paul F. Van Ryssel is a Nanaimo writer, and The Second Horizon: A Quiet Call To Remember What Was Never Lost is his book, written for men who have carried a lot for a long time. He sells signed copies himself, for pickup in Nanaimo or shipped, and bookstores can order the paperback by its ISBN. He came back to us after we built his council campaign website.",
+    needed:
+      "Paul had already drafted a site for the book and liked how it felt: cream paper, deep navy and sunset gold. He needed it rebuilt so it loads fast, shows up when people search the book's name, and stays easy for him to keep current. Readers had to be able to ask for a signed copy without paying a card fee, choosing pickup or shipping, and to write to him privately. Partway through he sent us a design guide of his own, and the finished page had to match it.",
+    builtIntro:
+      "We kept the look Paul chose, then built the few things a self-published author uses every week.",
+    built: [
+      {
+        title: "One calm page, laid out the way Paul drew it",
+        body: "The page opens on a west coast beach at sunset with the book standing in the light, his dedication above the title and two buttons below. Every section after that sits on the same warm ivory, stacked like panels with a soft shadow, following the design guide Paul sent us. The sea moves, but quietly: a slow drift toward the sun and light catching the water, switched off for anyone whose device asks for less motion.",
+      },
+      {
+        title: "Signed copies without a checkout",
+        body: "A short form asks how many copies and whether the reader will pick up in Nanaimo or have it shipped. Pickup offers Interac e-Transfer or cash; shipping asks for the city, and Paul replies with the total before anyone pays. Nothing is charged on the site, every request is saved before the email goes out, and the reader gets a note saying it arrived.",
+      },
+      {
+        title: "A private way to write to Paul",
+        body: "The book invites readers to share what stayed with them, so the page ends with an open invitation and a letter form that goes to its own inbox. Only the words are required. A name and email are there for anyone who would like a reply.",
+      },
+      {
+        title: "Every word and photo, his to change",
+        body: "Paul signs in with a code sent to his email, then clicks any heading, paragraph or reader quote on the live page and retypes it, swaps a photo, or adds an announcement when he has a signing coming up. Changes show a moment after he stops typing.",
+      },
+      {
+        title: "Found by the book's name",
+        body: "Google reads the page as a book with its author, ISBN and price, the excerpt sits on the page in full with its line breaks, and a shared link shows the cover. Readers and bookstores can copy the ISBN with a single tap.",
+      },
+      {
+        title: "His address, in his name",
+        body: "We registered thesecondhorizon.ca and moved it into Paul's name, so the address belongs to him. Both forms are guarded by a bot check that runs out of sight, so readers are not asked to solve a puzzle.",
+      },
+    ],
+    design:
+      "The palette is Paul's: warm ivory, deep navy and sunset gold, with the words set in a classic book serif. His guide asked for less, so we took things away: no logo, no decoration between sections, four links across the top, and the passage laid out the way it sits in print. The footer is solid navy, as quiet as a back cover.",
+    stats: [
+      { value: "100%", label: "of the book's words on the page, changed by Paul in place" },
+      { value: "$0", label: "in card fees: readers pay Paul directly by e-Transfer or cash" },
+      { value: "0", label: "puzzles for readers: the bot check on both forms runs out of sight" },
+    ],
+    result:
+      "The site went public on thesecondhorizon.ca on December 1, matching the design guide Paul sent us. Readers can find the book, read a full passage, ask for a signed copy or write to Paul from one page, and Paul keeps it current himself, from a new reader quote to the next signing.",
+  },
+  {
     slug: "smugglers-cove",
     // "Pub", not "Tavern": the owners settled the name on 2026-09-28 and it
     // matches their Business Profile, the domain and the logo. The business
