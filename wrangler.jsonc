@@ -2,6 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "vdtsites",
   "main": ".open-next/worker.js",
+  // The page-refresh queue (memoryQueue in open-next.config.ts) asks this same
+  // Worker to rebuild a stale page through this binding.
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "vdtsites" }],
   "compatibility_date": "2025-01-01",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {

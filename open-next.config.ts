@@ -2,6 +2,7 @@ import { defineCloudflareConfig } from "@opennextjs/cloudflare";
 import kvIncrementalCache from "@opennextjs/cloudflare/overrides/incremental-cache/kv-incremental-cache";
 import d1NextTagCache from "@opennextjs/cloudflare/overrides/tag-cache/d1-next-tag-cache";
 
+import memoryQueue from "@opennextjs/cloudflare/overrides/queue/memory-queue";
 /**
  * Why this isn't the empty default config:
  *
@@ -37,8 +38,19 @@ import d1NextTagCache from "@opennextjs/cloudflare/overrides/tag-cache/d1-next-t
  *    (`memory-queue` plus a WORKER_SELF_REFERENCE service binding, or the
  *    Durable Object queue). Junk Matters runs this same ISR setup without
  *    interception and is the reference config.
+ *
+ * 3. 2026-12-03: the memory queue below is that real queue. Without it the
+ *    5-minute refresh never ran (pages answered STALE until a save or a
+ *    deploy). Interception is still off; turning it back on is a separate
+ *    decision, and needs the `/?cb=123` check after deploying.
  */
 export default defineCloudflareConfig({
   incrementalCache: kvIncrementalCache,
   tagCache: d1NextTagCache,
+  // Time-based refresh (revalidate) needs a queue. Without one OpenNext's
+  // default drops every refresh ("Dummy queue is not implemented"), so pages
+  // stayed STALE until an editor save or a deploy (2026-12-03). The memory
+  // queue re-requests the page through the WORKER_SELF_REFERENCE binding in
+  // wrangler.jsonc, as on Westorch.
+  queue: memoryQueue,
 });
